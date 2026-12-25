@@ -28,8 +28,7 @@ export default function Contact() {
   }
 
   return (
-    <section id="contact" className="wrap grid gap-10 md:grid-cols-2">
-      <div>
+<section id="contact" className="wrap grid gap-6 md:grid-cols-2 !py-8 md:!py-10">      <div>
         <h2 className="title !mb-0">Let’s Build Something Together.</h2>
         <p className="mt-4 max-w-md text-muted">Have an opportunity, project idea or just want to connect? Feel free to reach out.</p>
         <ul className="mt-8 space-y-2 break-all">
@@ -38,7 +37,7 @@ export default function Contact() {
           {profile.github && <li><a className="hover:text-accent" href={profile.github} target="_blank" rel="noreferrer">GitHub</a></li>}
         </ul>
       </div>
-      <form onSubmit={submit} noValidate className="space-y-4">
+      <form onSubmit={submit} noValidate className="space-y-3">
         {Object.keys(empty).map((k) => {
           const Field = k === 'message' ? 'textarea' : 'input'
           return (

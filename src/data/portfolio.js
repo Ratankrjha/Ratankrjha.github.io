@@ -53,7 +53,7 @@ export const projects = [
     description: 'A mobile-first site presenting projects, skills and contact details, built with semantic HTML for accessibility and SEO.',
     tech: ['React.js', 'Tailwind CSS', 'JavaScript'],
     image: '/portfolio.png',
-     github: '', 
-     live: '',
+     github: 'https://github.com/Ratankrjha/portfolio',
+    live: 'https://portfolio-five-blond-joie323sup.vercel.app/',
   },
 ]

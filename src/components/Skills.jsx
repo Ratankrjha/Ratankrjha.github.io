@@ -19,7 +19,7 @@ const iconMap = {
   'VS Code': 'vscode/vscode-original',
 }
 
-const learning = ['Spring Boot', 'Hibernate', 'JPA']
+const learning = []
 
 function TechItem({ name }) {
   const cleanName = name.replace(/\s*\(.*\)/, '').trim()
